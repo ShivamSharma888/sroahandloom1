@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SROA Handloom | Empowering 500+ Women Artisans</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fafafa;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #222;
+}
+.navbar-brand {
+  color: #f8b500 !important;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+.nav-link {
+  color: #fff !important;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #f8b500 !important;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), 
+              url("https://images.unsplash.com/photo-1551334787-21e6bd3ab135?q=80&w=1600&auto=format&fit=crop") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 150px 20px;
+}
+.hero h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+.hero p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  opacity: 0.9;
+}
+.hero a.btn {
+  margin-top: 30px;
+  background-color: #f8b500;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+.hero a.btn:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Story Section */
+#story {
+  background-color: #fff8e1;
+  padding: 80px 0;
+}
+#story h2 {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+#story p {
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Products Section */
+#products {
+  padding: 80px 0;
+}
+#products h2 {
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.4s ease;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+}
+.product-card img {
+  height: 230px;
+  object-fit: cover;
+  width: 100%;
+}
+.product-card .card-body {
+  text-align: center;
+  padding: 20px;
+}
+.product-card h5 {
+  font-weight: 600;
+}
+
+/* Gallery */
+#gallery {
+  background-color: #f9f9f9;
+  padding: 80px 0;
+}
+#gallery h2 {
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+.gallery-img {
+  border-radius: 10px;
+  transition: transform 0.4s;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 50px 0;
+}
+footer h5 {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+footer a {
+  color: #f8b500;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #fff;
+}
+footer small {
+  color: #aaa;
+}
+
+/* Fade Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">SROA Handloom</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="auth.html" class="nav-link">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero fade-up" data-animate>
+  <div class="container">
+    <h1>Empowering Women, Weaving Heritage</h1>
+    <p>Over 500+ women artisans creating beautiful handmade products — preserving tradition, empowering lives.</p>
+    <a href="about.html" class="btn">Explore Our Story</a>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section id="story" class="fade-up" data-animate>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2>Our Story</h2>
+        <p>Founded by visionary women, <strong>SROA Handloom</strong> (Self-Reliant Orissa Artisans) is a cooperative supporting local artisans who handcraft traditional items such as <em>Pahari topis</em>, <em>woolen sweaters</em>, and <em>handwoven socks</em>. We promote fair trade, sustainable livelihoods, and the revival of rich Indian craftsmanship.</p>
+        <a href="about.html" class="btn btn-dark mt-3">Learn More</a>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src=" img/model7.jpg" class="img-fluid rounded shadow-lg" alt="Artisans">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="text-center fade-up" data-animate>
+  <div class="container">
+    <h2>Our Handmade Products</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card">
+          <img src="img/model5.jpg" alt="Pahari Topi">
+          <div class="card-body">
+            <h5>Pahari Topi</h5>
+            <p class="text-muted">Traditional handcrafted woolen caps made with care.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card">
+          <img src="img/model5.jpg" alt="Sweater">
+          <div class="card-body">
+            <h5>Woolen Sweaters</h5>
+            <p class="text-muted">Soft and warm sweaters made by skilled female artisans.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card">
+          <img src="img/paharitopi1.jpg" alt="Socks">
+          <div class="card-body">
+            <h5>Woolen Socks</h5>
+            <p class="text-muted">Cozy handmade socks perfect for winters in the hills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="text-center fade-up" data-animate>
+  <div class="container">
+    <h2>Gallery</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><img src="file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/paharitopi.jpg" class="img-fluid gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/paharitopi1.jpg" class="img-fluid gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/paharitopi.jpg" class="img-fluid gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/paharitopi1.jpg" class="img-fluid gallery-img" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5>SROA Handloom</h5>
+        <p>Empowering over 500 women artisans through sustainable and fair trade practices.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p>Email: info@sroahandloom.in<br>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <small>© 2025 SROA Handloom. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function animateOnScroll() {
+  document.querySelectorAll('[data-animate]').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll', animateOnScroll);
+window.addEventListener('load', animateOnScroll);
+</script>
+
+</body>
+</html>

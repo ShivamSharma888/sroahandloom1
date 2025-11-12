@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products — SROA Handloom</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  background: #f8f9fc;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  color: #ecca0a !important;
+}
+
+.nav-link.active {
+  color: #e6cb37 !important;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.product-hero {
+  background: linear-gradient(120deg, #f0e111, #252002);
+  color: white;
+  padding: 4rem 0 3rem;
+  text-align: center;
+}
+
+.product-hero h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+/* Filter Buttons */
+.filter-pill {
+  cursor: pointer;
+  border-radius: 50px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.filter-pill:hover, .filter-pill.active {
+  background: #ebb60a;
+  color: #fff !important;
+}
+
+/* Product Cards */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-footer {
+  background: #fff;
+}
+
+/* Search Bar */
+#search {
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  padding-left: 15px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ccc;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">SROA Handloom</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navBar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-outline-primary ms-3" href="auth.html">Login / Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="product-hero">
+  <div class="container">
+    <h2>Our Handmade Creations</h2>
+    <p class="text-light">Crafted by over 500 women artisans — each piece tells a story of tradition and skill.</p>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main class="py-5">
+  <div class="container">
+
+    <!-- FILTER + SEARCH -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+      <div class="mb-2">
+        <span class="filter-pill border active me-2" data-filter="all">All</span>
+        <span class="filter-pill border me-2" data-filter="sweaters">Sweaters</span>
+        <span class="filter-pill border me-2" data-filter="topi">Topi</span>
+        <span class="filter-pill border me-2" data-filter="phari">Phari</span>
+        <span class="filter-pill border me-2" data-filter="socks">Socks</span>
+      </div>
+      <input id="search" class="form-control form-control-sm" style="width:230px" placeholder="Search products...">
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div id="grid" class="row g-4"></div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center small">
+  <div>© SROA Handloom — Empowering Women Artisans</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const products = [
+  {id:1, title:'Classic Hand-knit Sweater', cat:'sweaters', price:1250, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model.jpg'},
+  {id:2, title:'Woolen Topi (Cap)', cat:'topi', price:350, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model5.jpg'},
+  {id:3, title:'Handwoven Phari (Shawl)', cat:'phari', price:900, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model5.jpg'},
+  {id:4, title:'Woolen Socks (Pair)', cat:'socks', price:150, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model5.jpg'},
+  {id:5, title:'Embroidered Topi', cat:'topi', price:450, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model.jpg'},
+  {id:6, title:'Kids Sweater', cat:'sweaters', price:850, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model5.jpg'},
+  {id:7, title:'Designer Phari Wrap', cat:'phari', price:1100, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model5.jpg'},
+  {id:8, title:'Traditional Woolen Socks', cat:'socks', price:200, img:'file:///c%3A/Users/HP/Desktop/sroa%20handloom/img/model.jpg'}
+];
+
+const grid = document.getElementById('grid');
+
+function render(list) {
+  grid.innerHTML = list.map(p => `
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="${p.img}" alt="${p.title}">
+        <div class="card-body">
+          <h6 class="card-title">${p.title}</h6>
+          <p class="small text-muted">${p.cat}</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <strong>₹${p.price}</strong>
+          <a href="auth.html" class="btn btn-sm btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+render(products);
+
+// FILTERING
+document.querySelectorAll('.filter-pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    if (f === 'all') render(products);
+    else render(products.filter(p => p.cat === f));
+  });
+});
+
+// SEARCH FUNCTION
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  render(products.filter(p =>
+    p.title.toLowerCase().includes(q) ||
+    p.cat.toLowerCase().includes(q)
+  ));
+});
+</script>
+
+
+</body>
+</html>
